@@ -1,0 +1,62 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button menu="main-menu"></ion-menu-button>
+    </ion-buttons>
+
+    <ion-title>Usuarios inscritos</ion-title>
+    <ion-buttons slot="end">
+
+      <ion-button routerLink="/gestion/buscar-cursos">
+        <ion-icon name="school-outline"></ion-icon>
+      </ion-button>
+      <ion-button routerLink="/inicio/cursos">
+        <ion-icon name="home-outline"></ion-icon>
+      </ion-button>
+
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-searchbar
+    placeholder="Buscar por nombre, correo o curso"
+    [(ngModel)]="busqueda"
+    (ionInput)="buscar()">
+  </ion-searchbar>
+
+  @if (usuariosFiltrados.length === 0) {
+    <ion-card>
+      <ion-card-content>
+        No hay usuarios registrados.
+      </ion-card-content>
+    </ion-card>
+  }
+
+  @for (usuario of usuariosFiltrados; track usuario.id) {
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>{{ usuario.nombre }}</ion-card-title>
+        <ion-card-subtitle>{{ usuario.correo }}</ion-card-subtitle>
+      </ion-card-header>
+
+      <ion-card-content>
+        <p><strong>Teléfono:</strong> {{ usuario.telefono }}</p>
+        <p><strong>Curso:</strong> {{ usuario.cursoNombre }}</p>
+        <p><strong>Fecha:</strong> {{ usuario.fechaInscripcion }}</p>
+
+        <ion-button color="warning" [routerLink]="['/gestion/actualizar-usuarios', usuario.id]">
+          <ion-icon name="create-outline" slot="start"></ion-icon>
+          Actualizar
+        </ion-button>
+
+        <ion-button color="danger" (click)="eliminar(usuario.id)">
+          <ion-icon name="trash-outline" slot="start"></ion-icon>
+          Eliminar
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+  }
+
+</ion-content>

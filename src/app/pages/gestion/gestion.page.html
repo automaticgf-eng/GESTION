@@ -1,0 +1,43 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Gestión</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card>
+    <img src="assets/img/gestion.jpg" alt="Gestión">
+
+    <ion-card-header>
+      <ion-card-title>Panel de administración</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <ion-button expand="block" routerLink="/sesion">
+        <ion-icon name="log-in-outline" slot="start"></ion-icon>
+        Iniciar sesión
+      </ion-button>
+
+      <ion-button expand="block" routerLink="/usuarios">
+        <ion-icon name="people-outline" slot="start"></ion-icon>
+        Gestionar usuarios
+      </ion-button>
+
+      <ion-button expand="block" routerLink="/agregar-cursos">
+        <ion-icon name="add-circle-outline" slot="start"></ion-icon>
+        Agregar cursos
+      </ion-button>
+
+      <ion-button expand="block" routerLink="/buscar-cursos">
+        <ion-icon name="search-outline" slot="start"></ion-icon>
+        Buscar cursos
+      </ion-button>
+
+      <ion-button expand="block" fill="clear" routerLink="/inicio">
+        Volver al inicio
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+
+</ion-content>

@@ -1,0 +1,46 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button menu="main-menu"></ion-menu-button>
+    </ion-buttons>
+
+    <ion-title>Cursos disponibles</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  @if (cursos.length === 0) {
+    <ion-card>
+      <ion-card-content>
+        No hay cursos creados todavía.
+      </ion-card-content>
+    </ion-card>
+  }
+
+  @for (curso of cursos; track curso.id) {
+    <ion-card>
+      <img [src]="curso.imagen || 'assets/img/curso-default.jpg'" alt="Imagen del curso">
+
+      <ion-card-header>
+        <ion-card-title>
+          <ion-icon name="book-outline"></ion-icon>
+          {{ curso.nombre }}
+        </ion-card-title>
+
+        <ion-card-subtitle>
+          {{ curso.instructor }} | {{ curso.duracion }}
+        </ion-card-subtitle>
+      </ion-card-header>
+
+      <ion-card-content>
+        <p>{{ curso.descripcion }}</p>
+
+        <ion-button expand="block" routerLink="/inicio/inscripcion">
+          Inscribirme
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+  }
+
+</ion-content>

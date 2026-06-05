@@ -1,0 +1,49 @@
+<ion-app>
+
+  <ion-menu side="start" menuId="main-menu" contentId="main-content">
+    <ion-header>
+      <ion-toolbar color="primary">
+        <ion-title>Menú</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <ion-content>
+      <ion-list>
+
+        <ion-menu-toggle auto-hide="true">
+          <ion-item routerLink="/saludo" routerDirection="root">
+            <ion-icon name="home-outline" slot="start"></ion-icon>
+            <ion-label>Saludo</ion-label>
+          </ion-item>
+        </ion-menu-toggle>
+
+        <ion-menu-toggle auto-hide="true">
+          <ion-item routerLink="/inicio/cursos" routerDirection="root">
+            <ion-icon name="book-outline" slot="start"></ion-icon>
+            <ion-label>Cursos</ion-label>
+          </ion-item>
+        </ion-menu-toggle>
+
+        <ion-menu-toggle auto-hide="true">
+          <ion-item routerLink="/inicio/inscripcion" routerDirection="root">
+            <ion-icon name="create-outline" slot="start"></ion-icon>
+            <ion-label>Inscripción</ion-label>
+          </ion-item>
+        </ion-menu-toggle>
+
+        <ion-menu-toggle auto-hide="true">
+          <ion-item routerLink="/gestion/sesion" routerDirection="root">
+            <ion-icon name="settings-outline" slot="start"></ion-icon>
+            <ion-label>Gestión</ion-label>
+          </ion-item>
+        </ion-menu-toggle>
+
+      </ion-list>
+    </ion-content>
+  </ion-menu>
+
+  <div class="ion-page" id="main-content">
+    <ion-router-outlet></ion-router-outlet>
+  </div>
+
+</ion-app>

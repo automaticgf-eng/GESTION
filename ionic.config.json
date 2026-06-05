@@ -1,0 +1,7 @@
+{
+  "name": "GESTION",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
