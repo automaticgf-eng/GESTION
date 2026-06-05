@@ -1,0 +1,166 @@
+ion-content {
+  --background: linear-gradient(
+    180deg,
+    #f4f9ff 0%,
+    #e8f3ff 50%,
+    #dceeff 100%
+  );
+}
+
+ion-toolbar {
+  --background: linear-gradient(
+    135deg,
+    #7cb8ff,
+    #a8d8ff
+  );
+  --color: #ffffff;
+}
+
+ion-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+ion-menu-button,
+ion-toolbar ion-button {
+  --color: #ffffff;
+}
+
+ion-searchbar {
+  --background: rgba(255, 255, 255, 0.95);
+  --border-radius: 18px;
+  --box-shadow: 0 8px 20px rgba(122, 184, 255, 0.15);
+  --placeholder-color: #7b98ba;
+
+  margin-bottom: 22px;
+}
+
+ion-card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 26px;
+  overflow: hidden;
+
+  border: 1px solid rgba(185, 225, 255, 0.5);
+
+  box-shadow:
+    0 12px 30px rgba(115, 180, 255, 0.15),
+    0 4px 12px rgba(115, 180, 255, 0.08);
+
+  margin-bottom: 24px;
+
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.5s ease;
+}
+
+ion-card:hover {
+  transform: translateY(-4px);
+}
+
+ion-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+ion-card-header {
+  background: linear-gradient(
+    135deg,
+    #eef7ff,
+    #f8fcff
+  );
+}
+
+ion-card-title {
+  color: #3c6ea8;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+ion-card-subtitle {
+  color: #7896b8;
+  font-size: 0.92rem;
+  margin-top: 6px;
+}
+
+ion-card-content {
+  padding: 18px;
+}
+
+ion-card-content p {
+  color: #5e728e;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+ion-button {
+  margin-top: 12px;
+  margin-right: 10px;
+
+  --border-radius: 15px;
+
+  font-weight: 600;
+  letter-spacing: 0.4px;
+
+  transition: all 0.3s ease;
+}
+
+ion-button:hover {
+  transform: translateY(-2px);
+}
+
+ion-button[color="warning"] {
+  --background: linear-gradient(
+    135deg,
+    #8ec7ff,
+    #b6e0ff
+  );
+
+  --color: #ffffff;
+
+  --box-shadow: 0 6px 16px rgba(142, 199, 255, 0.35);
+}
+
+ion-button[color="danger"] {
+  --background: linear-gradient(
+    135deg,
+    #69adff,
+    #90c8ff
+  );
+
+  --color: #ffffff;
+
+  --box-shadow: 0 6px 16px rgba(105, 173, 255, 0.35);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 768px) {
+  ion-searchbar {
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 24px;
+  }
+
+  ion-card {
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 24px;
+  }
+
+  ion-card img {
+    height: 280px;
+  }
+}

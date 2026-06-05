@@ -24,6 +24,7 @@ import {
 @Component({
   selector: 'app-inicio',
   templateUrl: './inicio.page.html',
+  styleUrl: './inicio.page.scss',
   standalone: true,
   imports: [
     RouterLink,

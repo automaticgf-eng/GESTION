@@ -13,6 +13,7 @@ import { schoolOutline } from 'ionicons/icons';
 @Component({
   selector: 'app-saludo',
   templateUrl: './saludo.page.html',
+  styleUrl: './saludo.page.scss',
   standalone: true,
   imports: [
     IonContent,

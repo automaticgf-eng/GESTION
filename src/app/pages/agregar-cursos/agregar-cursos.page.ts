@@ -27,6 +27,7 @@ import { Curso } from '../../models/curso.model';
 @Component({
   selector: 'app-agregar-cursos',
   templateUrl: './agregar-cursos.page.html',
+  styleUrl: './agregar-cursos.page.scss',
   standalone: true,
   imports: [
     FormsModule,

@@ -1,0 +1,100 @@
+ion-menu {
+  --width: 280px;
+}
+
+ion-menu ion-toolbar {
+  --background: #7cb8ff,
+  --color: #ffffff;
+}
+
+ion-menu ion-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+ion-menu ion-content {
+  --background: linear-gradient(
+    180deg,
+    #b5d4f0 100%
+  );
+
+}
+
+ion-list {
+  background: transparent;
+  padding: 16px;
+}
+
+ion-item {
+  --background: rgba(255, 255, 255, 0.9);
+  --border-radius: 18px;
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+
+  margin-bottom: 14px;
+
+  border: 1px solid rgba(185, 225, 255, 0.5);
+
+  box-shadow:
+    0 6px 16px rgba(115, 180, 255, 0.12);
+
+  transition: all 0.3s ease;
+}
+
+ion-item:hover {
+  transform: translateX(6px);
+}
+
+ion-item ion-icon {
+  color: #6eb5ff;
+  font-size: 1.4rem;
+}
+
+ion-item ion-label {
+  color: #426b9d;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+ion-item.item-selected,
+ion-item.router-link-active {
+  --background: linear-gradient(
+    135deg,
+    #7dbaff,
+    #a9d7ff
+  );
+
+  --color: #ffffff;
+}
+
+ion-item.item-selected ion-icon,
+ion-item.router-link-active ion-icon,
+ion-item.item-selected ion-label,
+ion-item.router-link-active ion-label {
+  color: #ffffff;
+}
+
+ion-menu::part(backdrop) {
+  background: rgba(80, 140, 220, 0.2);
+  backdrop-filter: blur(4px);
+}
+
+ion-menu::part(container) {
+  overflow: hidden;
+
+  box-shadow:
+    8px 0 30px rgba(100, 160, 255, 0.2);
+}
+
+ion-list::before {
+  content: "";
+  display: block;
+  height: 120px;
+
+  background: url("https://cdn.prod.website-files.com/6255854a3f29166e78b0d067/69f3c1bdb21ed48b5a86c84f_Fondo.webp")
+    center no-repeat;
+  background-size: contain;
+  margin-bottom: 10px;
+}

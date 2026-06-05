@@ -26,6 +26,7 @@ import { Usuario } from '../../models/usuario.model';
 @Component({
   selector: 'app-usuarios',
   templateUrl: './usuarios.page.html',
+  styleUrl: './usuarios.page.scss',
   standalone: true,
   imports: [
     FormsModule,

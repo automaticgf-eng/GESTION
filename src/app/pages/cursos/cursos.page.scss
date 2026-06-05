@@ -1,0 +1,152 @@
+ion-content {
+  --background: linear-gradient(
+    180deg,
+    #f5faff 0%,
+    #eaf4ff 50%,
+    #dceeff 100%
+  );
+}
+
+ion-toolbar {
+  --background: linear-gradient(
+    135deg,
+    #82bbff,
+    #a7d7ff
+  );
+  --color: white;
+}
+
+ion-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+ion-menu-button {
+  --color: white;
+}
+
+ion-card {
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 24px;
+  overflow: hidden;
+  margin-bottom: 24px;
+
+  border: 1px solid rgba(180, 220, 255, 0.5);
+
+  box-shadow:
+    0 10px 25px rgba(102, 170, 255, 0.15),
+    0 4px 12px rgba(102, 170, 255, 0.08);
+
+  transition: all 0.3s ease;
+}
+
+ion-card:hover {
+  transform: translateY(-4px);
+}
+
+ion-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(210, 230, 255, 0.5);
+}
+
+ion-card-header {
+  padding: 18px;
+}
+
+ion-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #3970b8;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+ion-card-title ion-icon {
+  color: #63b0ff;
+  font-size: 1.4rem;
+}
+
+ion-card-subtitle {
+  margin-top: 8px;
+  color: #7d97b8;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+ion-card-content {
+  padding: 0 18px 20px 18px;
+}
+
+ion-card-content p {
+  color: #5f6f86;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+}
+
+ion-button {
+  --background: linear-gradient(
+    135deg,
+    #7abaff,
+    #9dd4ff
+  );
+
+  --border-radius: 16px;
+  --box-shadow: 0 6px 18px rgba(122, 186, 255, 0.35);
+
+  height: 50px;
+
+  font-weight: 600;
+  letter-spacing: 0.4px;
+
+  transition: all 0.3s ease;
+}
+
+ion-button:hover {
+  transform: translateY(-2px);
+}
+
+ion-button:active {
+  transform: scale(0.98);
+}
+
+ion-card-content {
+  text-align: center;
+}
+
+ion-card-content:has(> :not(*)) {
+  color: #6d8fb8;
+}
+
+ion-card {
+  animation: fadeInUp 0.5s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 768px) {
+  ion-card {
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  ion-card img {
+    height: 280px;
+  }
+}

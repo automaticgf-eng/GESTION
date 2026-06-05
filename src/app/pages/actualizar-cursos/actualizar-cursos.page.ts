@@ -26,6 +26,7 @@ import { Curso } from '../../models/curso.model';
 @Component({
   selector: 'app-actualizar-cursos',
   templateUrl: './actualizar-cursos.page.html',
+  styleUrl: './actualizar-cursos.page.scss',
   standalone: true,
   imports: [
     FormsModule,

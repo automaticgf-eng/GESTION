@@ -31,6 +31,7 @@ import { Usuario } from '../../models/usuario.model';
 @Component({
   selector: 'app-inscripcion',
   templateUrl: './inscripcion.page.html',
+  styleUrl: './inscripcion.page.scss',
   standalone: true,
   imports: [
     FormsModule,

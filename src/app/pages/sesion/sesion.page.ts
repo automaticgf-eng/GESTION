@@ -23,6 +23,7 @@ import {
 @Component({
   selector: 'app-sesion',
   templateUrl: './sesion.page.html',
+  styleUrl: './sesion.page.scss',
   standalone: true,
   imports: [
     FormsModule,

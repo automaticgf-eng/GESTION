@@ -26,6 +26,7 @@ import { Curso } from '../../models/curso.model';
 @Component({
   selector: 'app-buscar-cursos',
   templateUrl: './buscar-cursos.page.html',
+  styleUrl: './buscar-cursos.page.scss',
   standalone: true,
   imports: [
     FormsModule,

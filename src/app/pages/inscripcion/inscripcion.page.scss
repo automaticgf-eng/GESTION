@@ -1,0 +1,147 @@
+ion-content {
+  --background: linear-gradient(
+    180deg,
+    #f6fbff 0%,
+    #eaf5ff 50%,
+    #dcebff 100%
+  );
+}
+
+ion-toolbar {
+  --background: linear-gradient(
+    135deg,
+    #84bfff,
+    #acd8ff
+  );
+  --color: #ffffff;
+}
+
+ion-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+ion-menu-button {
+  --color: #ffffff;
+}
+
+ion-card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 26px;
+  overflow: hidden;
+  border: 1px solid rgba(180, 220, 255, 0.5);
+
+  box-shadow:
+    0 12px 30px rgba(108, 174, 255, 0.15),
+    0 4px 12px rgba(108, 174, 255, 0.08);
+
+  animation: slideUp 0.5s ease;
+}
+
+ion-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+ion-card-header {
+  background: linear-gradient(
+    135deg,
+    #eef7ff,
+    #f8fcff
+  );
+}
+
+ion-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #3d6fa9;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+ion-card-title ion-icon {
+  color: #62b0ff;
+  font-size: 1.5rem;
+}
+
+ion-card-content {
+  padding: 20px;
+}
+
+ion-item {
+  --background: #f7fbff;
+  --border-radius: 14px;
+  margin-bottom: 14px;
+  border: 1px solid #d8ebff;
+}
+
+ion-label {
+  color: #5f84b1 !important;
+  font-weight: 500;
+}
+
+ion-input,
+ion-select {
+  --color: #45678f;
+}
+
+ion-button {
+  margin-top: 16px;
+  height: 52px;
+
+  --border-radius: 16px;
+
+  --background: linear-gradient(
+    135deg,
+    #7dbbff,
+    #9fd5ff
+  );
+
+  --box-shadow: 0 8px 20px rgba(125, 187, 255, 0.3);
+
+  font-weight: 600;
+  letter-spacing: 0.4px;
+
+  transition: all 0.3s ease;
+}
+
+ion-button:hover {
+  transform: translateY(-2px);
+}
+
+ion-button[fill="clear"] {
+  --background: transparent;
+  --color: #5b97d6;
+  --box-shadow: none;
+}
+
+ion-button[fill="clear"]:hover {
+  transform: none;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 768px) {
+  ion-card {
+    max-width: 750px;
+    margin: auto;
+  }
+
+  ion-card img {
+    height: 280px;
+  }
+}

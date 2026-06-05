@@ -24,6 +24,7 @@ import { Curso } from '../../models/curso.model';
 @Component({
   selector: 'app-cursos',
   templateUrl: './cursos.page.html',
+  styleUrl: './cursos.page.scss',
   standalone: true,
   imports: [
     RouterLink,

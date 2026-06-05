@@ -28,6 +28,7 @@ import { Curso } from '../../models/curso.model';
 @Component({
   selector: 'app-actualizar-usuarios',
   templateUrl: './actualizar-usuarios.page.html',
+  styleUrl: './actualizar-usuarios.page.scss',
   standalone: true,
   imports: [
     FormsModule,

@@ -1,0 +1,136 @@
+ion-content {
+  --background: linear-gradient(
+    180deg,
+    #f4f9ff 0%,
+    #e8f3ff 50%,
+    #dcebff 100%
+  );
+}
+
+ion-toolbar {
+  --background: linear-gradient(
+    135deg,
+    #7dbaff,
+    #a8d8ff
+  );
+  --color: #ffffff;
+}
+
+ion-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+ion-menu-button,
+ion-toolbar ion-button {
+  --color: #ffffff;
+}
+
+ion-card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 28px;
+  overflow: hidden;
+
+  border: 1px solid rgba(185, 225, 255, 0.5);
+
+  box-shadow:
+    0 12px 30px rgba(115, 180, 255, 0.15),
+    0 4px 12px rgba(115, 180, 255, 0.08);
+
+  animation: slideUp 0.5s ease;
+}
+
+ion-card-header {
+  background: linear-gradient(
+    135deg,
+    #eef7ff,
+    #f9fcff
+  );
+  padding: 22px;
+}
+
+ion-card-title {
+  text-align: center;
+  color: #3c6ea8;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+ion-card-content {
+  padding: 22px;
+}
+
+ion-item {
+  --background: #f8fbff;
+  --border-radius: 16px;
+
+  border: 1px solid #d9ebff;
+
+  margin-bottom: 16px;
+}
+
+ion-label {
+  color: #5f85b1 !important;
+  font-weight: 500;
+}
+
+ion-input,
+ion-select {
+  --color: #45688f;
+}
+
+ion-button[expand="block"] {
+  height: 54px;
+  margin-top: 18px;
+
+  --border-radius: 18px;
+
+  font-weight: 700;
+  letter-spacing: 0.5px;
+
+  transition: all 0.3s ease;
+}
+
+ion-button[expand="block"]:hover {
+  transform: translateY(-2px);
+}
+
+ion-button[expand="block"]:active {
+  transform: scale(0.98);
+}
+
+ion-button:not([fill="clear"]) {
+  --background: linear-gradient(
+    135deg,
+    #79b7ff,
+    #9fd5ff
+  );
+
+  --box-shadow: 0 8px 20px rgba(121, 183, 255, 0.35);
+}
+
+ion-button[fill="clear"] {
+  --background: transparent;
+  --color: #5a97d8;
+  --box-shadow: none;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 768px) {
+  ion-card {
+    max-width: 700px;
+    margin: auto;
+  }
+}
